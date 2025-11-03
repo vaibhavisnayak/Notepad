@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".ForgotPinActivity">
+
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/backspace"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:src="@drawable/ic_arrow_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/forgot_pin_header"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnBack" />
+
+    <EditText
+        android:id="@+id/etNewPin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:autofillHints="password"
+        android:background="@drawable/bordered_background"
+        android:hint="@string/enter_pin_hint"
+        android:inputType="numberPassword"
+        android:maxLength="4"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvHeader" />
+
+    <EditText
+        android:id="@+id/etConfirmPin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:autofillHints="password"
+        android:background="@drawable/bordered_background"
+        android:hint="@string/confirm_pin_hint"
+        android:inputType="numberPassword"
+        android:maxLength="4"
+        android:padding="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etNewPin" />
+
+    <GridLayout
+        android:id="@+id/keypad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        app:layout_constraintBottom_toTopOf="@id/btnSubmit"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etConfirmPin">
+        <Button style="@style/KeypadButton" android:id="@+id/btn1" android:text="@string/number_1"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn2" android:text="@string/number_2"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn3" android:text="@string/number_3"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn4" android:text="@string/number_4"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn5" android:text="@string/number_5"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn6" android:text="@string/number_6"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn7" android:text="@string/number_7"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn8" android:text="@string/number_8"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn9" android:text="@string/number_9"/>
+        <View style="@style/KeypadButton.Empty"/>
+        <Button style="@style/KeypadButton" android:id="@+id/btn0" android:text="@string/number_0"/>
+        <ImageButton style="@style/KeypadButton" android:id="@+id/btnBackspace" android:src="@drawable/ic_arrow_back" android:contentDescription="@string/backspace"/>
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/button_blue_background"
+        android:text="@string/submit_button"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

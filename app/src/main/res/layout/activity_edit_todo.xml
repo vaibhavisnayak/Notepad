@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <androidx.appcompat.widget.Toolbar
+    android:id="@+id/toolbar_edit"
+        android:layout_marginTop="50dp"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+
+    app:title="Edit Task"
+    app:titleTextColor="@color/black"
+    android:elevation="4dp" />
+
+    <EditText
+        android:id="@+id/etEditTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Edit your task"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:gravity="top"
+        android:inputType="textCapSentences|textMultiLine"
+        android:layout_below="@id/toolbar_edit"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginTop="24dp"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/colorOnSurfaceVariant" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnDoneEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Done"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:layout_above="@+id/bottomNav"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="?attr/colorPrimary"
+        android:textColor="?attr/colorOnPrimary" />
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:menu="@menu/bottom_nav_menu"
+        android:background="?attr/colorSurface"
+        app:itemIconTint="?attr/colorOnSurfaceVariant"
+        app:itemTextColor="?attr/colorOnSurfaceVariant"/>
+</RelativeLayout>

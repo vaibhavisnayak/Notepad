@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Notepad2" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Notepad2" parent="Base.Theme.Notepad2" />
+
+    <style name="KeypadButton">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">12dp</item>
+        <item name="android:background">@drawable/button_keypad_background</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="KeypadButton.Empty">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <style name="PinDot">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:src">@drawable/pin_dot_empty</item>
+    </style>
+
+
+    <style name="AppTheme.Light" parent="Theme.Material3.Light.NoActionBar">
+    </style>
+
+    <style name="AppTheme.Dark" parent="Theme.Material3.Dark.NoActionBar">
+    </style>
+
+    <style name="AppTheme.Light.Purple" parent="AppTheme.Light">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+    <style name="AppTheme.Light.Blue" parent="AppTheme.Light">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryVariant">#0077C2</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+    <style name="AppTheme.Light.Green" parent="AppTheme.Light">
+        <item name="colorPrimary">@color/green</item>
+        <item name="colorPrimaryVariant">#388E3C</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+    <style name="AppTheme.Light.Red" parent="AppTheme.Light">
+        <item name="colorPrimary">@color/red</item>
+        <item name="colorPrimaryVariant">#D32F2F</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="AppTheme.Dark.Purple" parent="AppTheme.Dark">
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/black</item>
+    </style>
+    <style name="AppTheme.Dark.Blue" parent="AppTheme.Dark">
+        <item name="colorPrimary">#90CAF9</item>
+        <item name="colorPrimaryVariant">#0077C2</item>
+        <item name="colorOnPrimary">@color/black</item>
+    </style>
+    <style name="AppTheme.Dark.Green" parent="AppTheme.Dark">
+        <item name="colorPrimary">#A5D6A7</item>
+        <item name="colorPrimaryVariant">#388E3C</item>
+        <item name="colorOnPrimary">@color/black</item>
+    </style>
+    <style name="AppTheme.Dark.Red" parent="AppTheme.Dark">
+        <item name="colorPrimary">#EF9A9A</item>
+        <item name="colorPrimaryVariant">#D32F2F</item>
+        <item name="colorOnPrimary">@color/black</item>
+    </style>
+
+</resources>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".EnterPinActivity">
+
+    <TextView
+        android:id="@+id/tvPinHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/enter_pin_header"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnBackground" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/layout_dots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPinHeader">
+
+        <ImageView
+            style="@style/PinDot"
+            android:id="@+id/dot1"
+            android:contentDescription="@string/pin_dot"
+            app:tint="?attr/colorOnBackground" />
+        <ImageView
+            style="@style/PinDot"
+            android:id="@+id/dot2"
+            android:contentDescription="@string/pin_dot"
+            app:tint="?attr/colorOnBackground" />
+        <ImageView
+            style="@style/PinDot"
+            android:id="@+id/dot3"
+            android:contentDescription="@string/pin_dot"
+            app:tint="?attr/colorOnBackground" />
+        <ImageView
+            style="@style/PinDot"
+            android:id="@+id/dot4"
+            android:contentDescription="@string/pin_dot"
+            app:tint="?attr/colorOnBackground" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnEnterPin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/enter_pin_header"
+        app:cornerRadius="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_dots"/>
+
+    <GridLayout
+        android:id="@+id/keypad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:columnCount="3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnEnterPin">
+
+        <Button
+            android:id="@+id/btn1"
+            style="@style/KeypadButton"
+            android:text="@string/number_1" />
+        <Button
+            android:id="@+id/btn2"
+            style="@style/KeypadButton"
+            android:text="@string/number_2" />
+        <Button
+            android:id="@+id/btn3"
+            style="@style/KeypadButton"
+            android:text="@string/number_3" />
+        <Button
+            android:id="@+id/btn4"
+            style="@style/KeypadButton"
+            android:text="@string/number_4" />
+        <Button
+            android:id="@+id/btn5"
+            style="@style/KeypadButton"
+            android:text="@string/number_5" />
+        <Button
+            android:id="@+id/btn6"
+            style="@style/KeypadButton"
+            android:text="@string/number_6" />
+        <Button
+            android:id="@+id/btn7"
+            style="@style/KeypadButton"
+            android:text="@string/number_7" />
+        <Button
+            android:id="@+id/btn8"
+            style="@style/KeypadButton"
+            android:text="@string/number_8" />
+        <Button
+            android:id="@+id/btn9"
+            style="@style/KeypadButton"
+            android:text="@string/number_9" />
+        <View
+            style="@style/KeypadButton.Empty" />
+        <Button
+            android:id="@+id/btn0"
+            style="@style/KeypadButton"
+            android:text="@string/number_0" />
+
+        <ImageButton
+            android:id="@+id/btnBackspace"
+            style="@style/KeypadButton"
+            android:contentDescription="@string/backspace"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="?attr/colorOnSurface" /> </GridLayout>
+
+    <TextView
+        android:id="@+id/tvForgotPin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="@string/forgot_pin_prompt"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+
+        android:textColor="?attr/colorPrimary" />
+</androidx.constraintlayout.widget.ConstraintLayout>
